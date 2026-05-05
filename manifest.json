@@ -1,0 +1,16 @@
+{
+  "name": "未来の自分への手紙ジェネレーター",
+  "short_name": "未来の自分への手紙ジェネ",
+  "description": "恋愛Note 200本シリーズ / app195",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fce4ec",
+  "theme_color": "#e91e63",
+  "icons": [
+    { "src": "icons/icon-72.png",  "sizes": "72x72",   "type": "image/png" },
+    { "src": "icons/icon-128.png", "sizes": "128x128", "type": "image/png" },
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-256.png", "sizes": "256x256", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
